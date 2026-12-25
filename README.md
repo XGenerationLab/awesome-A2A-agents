@@ -13,6 +13,7 @@ A2A is an open protocol enabling communication and interoperability between opaq
 
 ### Community agents
 - [pab1it0/google-maps-a2a](https://github.com/pab1it0/google-maps-a2a) An A2A-compliant server that provides Google Maps capabilities including geocoding, reverse geocoding, directions, places search, place details, and distance matrix calculations. Supports multiple input/output formats and provides a standardized agent card for capability discovery.
+- [TEA-Core/mooncatcherwire-mcp](https://github.com/TEA-Core/mooncatcherwire-mcp) - Free read-only crypto news A2A agent. Card: https://www.mooncatcherwire.com/.well-known/agent-card.json
 
 ## Tutorial
 - [How to Build Two Python Agents with Google’s A2A Protocol](https://www.aisharenet.com/a2a/)
